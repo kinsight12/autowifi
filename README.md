@@ -5,7 +5,7 @@
 <h1 align="center">autowifi</h1>
 
 <p align="center">
-  自己连接你的wifi
+  自动帮你连接wifi
 </p>
 
 <p align="center">
